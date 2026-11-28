@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,3500,5,49800,244.72,10.15,31.05,"Jalen Brunson, Ryan Rollins, Sidy Cissoko, Landry Shamet, Brook Lopez, Jrue Holiday, Will Richard, Victor Wembanyama",20,27.22
+2,balanced,3500,5,49800,244.24,10.92,32.75,"Jrue Holiday, Will Richard, Cam Spencer, Landry Shamet, Donovan Clingan, Cedric Coward, Sidy Cissoko, Victor Wembanyama",20,27.55
+3,balanced,3500,5,50000,243.85,10.37,31.53,"Jrue Holiday, Will Richard, Sidy Cissoko, Jerami Grant, Donovan Clingan, Jalen Brunson, Trey Lyles, Victor Wembanyama",20,26.78

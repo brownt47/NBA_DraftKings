@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,4000,5,50000,241.98,10.14,29.39,"Jrue Holiday, Ryan Rollins, Cam Spencer, Karl-Anthony Towns, Donovan Clingan, L.J. Cryer, Cedric Coward, Brook Lopez",20,27.05
+2,balanced,4000,5,50000,241.61,9.87,28.62,"L.J. Cryer, Javon Small, Sidy Cissoko, Karl-Anthony Towns, Donovan Clingan, Jalen Brunson, Jrue Holiday, Brook Lopez",20,27.85
+3,balanced,4000,5,50000,240.81,9.07,26.36,"Jalen Brunson, Sidy Cissoko, Jerami Grant, Karl-Anthony Towns, Donovan Clingan, Cam Spencer, Jrue Holiday, Landry Shamet",20,28.83

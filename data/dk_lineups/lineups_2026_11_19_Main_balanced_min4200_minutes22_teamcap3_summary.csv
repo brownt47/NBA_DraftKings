@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,4200,3,50000,241.92,10.46,31.9,"Jrue Holiday, Ryan Rollins, Sidy Cissoko, Jerami Grant, Donovan Clingan, Cedric Coward, Mikal Bridges, Victor Wembanyama",22,26.67
+2,balanced,4200,3,50000,241.05,10.73,32.5,"Ryan Rollins, Sidy Cissoko, Jrue Holiday, Rui Hachimura, Donovan Clingan, Cam Spencer, Jaylen Wells, Victor Wembanyama",22,27.15
+3,balanced,4200,3,49900,239.19,9.95,30.78,"Jrue Holiday, Ryan Rollins, Sidy Cissoko, Max Strus, Donovan Clingan, Javon Small, Jaime Jaquez Jr., Victor Wembanyama",22,25.92

@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,4000,3,50000,243.3,9.64,28.07,"Jrue Holiday, Ryan Rollins, Jaime Jaquez Jr., Jerami Grant, Donovan Clingan, Jalen Brunson, Cedric Coward, Brook Lopez",22,27.12
+2,balanced,4000,3,50000,243.3,10.45,30.04,"Jalen Brunson, Sidy Cissoko, Jrue Holiday, Rui Hachimura, Donovan Clingan, Cedric Coward, Cam Spencer, Brook Lopez",22,28.6
+3,balanced,4000,3,50000,242.46,8.94,26.2,"Jrue Holiday, Ryan Rollins, Cedric Coward, Jaden McDaniels, Donovan Clingan, Jalen Brunson, Sidy Cissoko, Javon Small",22,28.28

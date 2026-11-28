@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,3000,8,50000,250.47,11.76,35.05,"Kasparas Jakucionis, Will Richard, Sidy Cissoko, Taylor Hendricks, Donovan Clingan, Deni Avdija, Jrue Holiday, Victor Wembanyama",0,25.6
+2,balanced,3000,8,50000,249.08,11.49,34.62,"Jrue Holiday, Ryan Rollins, Kasparas Jakucionis, Taylor Hendricks, Victor Wembanyama, Jalen Brunson, Georges Niang, Donovan Clingan",0,24.32
+3,balanced,3000,8,50000,248.73,9.06,26.51,"Jalen Brunson, Ryan Rollins, Will Richard, Georges Niang, Donovan Clingan, Jrue Holiday, Cedric Coward, Deni Avdija",0,26.5
