@@ -1,4 +1,4 @@
-
+﻿
 import argparse
 from pathlib import Path
 
@@ -13,7 +13,7 @@ from src.optimizer.classic import optimize_classic
 # LINEUP EXPERIMENT SETTINGS
 # ============================================================
 
-SLATE_DATE = "2026_11_20"
+SLATE_DATE = "2026_11_28"
 
 PROJECTIONS_FILE = (
     f"data/dk_projections/projections_{SLATE_DATE}_Main.pkl"
@@ -23,13 +23,16 @@ NUM_LINEUPS = 3
 MAX_PLAYER_OVERLAP = 5
 MAX_PLAYERS_PER_TEAM = 8
 MAX_PLAYERS_PER_MATCHUP = 8
-MIN_PLAYER_SALARY = 3100
-MIN_PLAYER_MINUTES = 0
+MIN_PLAYER_SALARY = 3500
+MIN_PLAYER_MINUTES = 22
 
-EXCLUDE_QUESTIONABLE = False
+EXCLUDE_QUESTIONABLE = True
 
 EXCLUDED_PLAYERS = [
-    "Meleek Thomas",
+    "Kelly Oubre Jr.",
+    "Noah Clowney",
+
+    #"Meleek Thomas",
     #"Terrence Shannon Jr.",
     #"Nolan Traore",
     #"Ryan Conwell",
@@ -397,3 +400,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+

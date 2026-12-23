@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,4500,3,50000,254.69,9.21,26.49,"Brayden Burries, Ryan Rollins, Franz Wagner, AJ Dybantsa, Moussa Diabate, Kelly Oubre Jr., Desmond Bane, Myles Turner",22.0,30.1
+2,balanced,4500,3,50000,254.6,9.16,26.31,"Ryan Rollins, Desmond Bane, AJ Dybantsa, Franz Wagner, Day'Ron Sharpe, Kyshawn George, Tristan da Silva, Myles Turner",22.0,31.0
+3,balanced,4500,3,50000,253.92,9.05,25.93,"Egor Demin, Kelly Oubre Jr., Desmond Bane, AJ Dybantsa, Myles Turner, Kyshawn George, Franz Wagner, Ivica Zubac",22.0,30.55

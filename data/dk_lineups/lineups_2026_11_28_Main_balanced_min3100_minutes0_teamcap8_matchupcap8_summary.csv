@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,3100,8,50000,256.79,8.93,25.61,"Christian Anderson, Desmond Bane, Noah Clowney, AJ Dybantsa, Moussa Diabate, Kyshawn George, Franz Wagner, Isaiah Hartenstein",0,31.25
+2,balanced,3100,8,50000,256.5,9.18,26.26,"Christian Anderson, Desmond Bane, AJ Dybantsa, Franz Wagner, Wendell Carter Jr., Kelly Oubre Jr., Jalen Smith, Moussa Diabate",0,30.65
+3,balanced,3100,8,50000,256.41,9.46,27.29,"Trae Young, Desmond Bane, Franz Wagner, AJ Dybantsa, Moussa Diabate, Kelly Oubre Jr., Noah Clowney, Myles Turner",0,30.72

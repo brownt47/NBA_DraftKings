@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,3100,3,50000,256.41,9.46,27.29,"Trae Young, Desmond Bane, Noah Clowney, Franz Wagner, Moussa Diabate, Kelly Oubre Jr., AJ Dybantsa, Myles Turner",22.0,30.72
+2,balanced,3100,3,49900,255.61,9.14,26.18,"Ryan Rollins, Desmond Bane, Noah Clowney, AJ Dybantsa, Myles Turner, Kyshawn George, Franz Wagner, Isaiah Hartenstein",22.0,30.67
+3,balanced,3100,3,50000,254.42,8.55,24.4,"VJ Edgecombe, Kyshawn George, AJ Dybantsa, Franz Wagner, Moussa Diabate, Kelly Oubre Jr., Noah Clowney, Wendell Carter Jr.",22.0,32.28
