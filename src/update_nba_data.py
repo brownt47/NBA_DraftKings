@@ -1,4 +1,4 @@
-﻿"""Update NBA player, participation, and team data."""
+﻿"""Update NBA player, participation, team, and odds data."""
 
 import subprocess
 import sys
@@ -20,6 +20,7 @@ def main():
 
     run_scraper("src.nba_scraper", "--participation")
     run_scraper("src.nba_team_scraper")
+    run_scraper("src.nba_odds_scraper", "--season", "2026-27")
 
     print("\n" + "=" * 40)
     print("NBA DATA UPDATE COMPLETE")

@@ -1,4 +1,3 @@
-
 name: Update NBA Data
 
 on:
@@ -42,8 +41,9 @@ jobs:
           git add data/nba_player_games_2026_27.csv
           git add data/nba_team_games_2026_27.csv
           git add data/nba_player_participation_2026_27.csv
+          git add data/nba_game_odds_2026_27.csv
           if ! git diff --cached --quiet; then
-            git commit -m "Update NBA player, team, and participation data"
+            git commit -m "Update NBA player, team, participation, and odds data"
             git push
           else
             echo "No changes to commit."

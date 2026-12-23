@@ -90,6 +90,14 @@ def main():
             "Update NBA game data",
             ["-m", "src.update_nba_data"],
         ),
+
+                (
+            "Collect pregame odds snapshot",
+            [
+                "-m", "src.nba_odds_scraper",
+                "--date", str(slate_date),
+            ],
+        ),
         (
             "Refresh DraftKings player mappings",
             ["-m", "src.match_players"],
@@ -130,7 +138,22 @@ def main():
     pipeline_start = time.time()
 
     for name, command in stages:
-        run_stage(name, command)
+
+        try:
+            run_stage(name, command)
+
+        except subprocess.CalledProcessError:
+
+            if name == "Collect pregame odds snapshot":
+
+                print(
+                    "\nWARNING: Pregame odds collection failed. "
+                    "Continuing without updated odds.",
+                    flush=True,
+                )
+
+            else:
+                raise
 
     print(f"\n{'=' * 60}")
     print("DAILY PIPELINE COMPLETE")
