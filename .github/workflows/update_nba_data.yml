@@ -16,10 +16,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.10"
           cache: pip
@@ -34,15 +34,16 @@ jobs:
         id: update
         run: python -m src.update_nba_data
 
-      - name: Commit updated CSV
+      - name: Commit updated CSVs
         if: ${{ success() || steps.update.outcome == 'failure' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/nba_player_games_2026_27.csv
           git add data/nba_team_games_2026_27.csv
+          git add data/nba_player_participation_2026_27.csv
           if ! git diff --cached --quiet; then
-            git commit -m "Update NBA player and team data"
+            git commit -m "Update NBA player, team, and participation data"
             git push
           else
             echo "No changes to commit."
