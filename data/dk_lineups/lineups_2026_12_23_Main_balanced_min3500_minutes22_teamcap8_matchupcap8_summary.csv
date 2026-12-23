@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,3500,8,49900,268.98,9.0,25.77,"Davion Mitchell, Jalen Green, Mikal Bridges, OG Anunoby, Bam Adebayo, Pelle Larsson, Klay Thompson, Karl-Anthony Towns",22,32.45
+2,balanced,3500,8,49900,266.45,11.04,32.08,"LaMelo Ball, Pelle Larsson, Mikal Bridges, Collin Murray-Boyles, Bam Adebayo, Davion Mitchell, John Collins, OG Anunoby",22,31.95
+3,balanced,3500,8,49900,266.07,9.96,28.62,"LaMelo Ball, Klay Thompson, Mikal Bridges, John Collins, Karl-Anthony Towns, Egor Demin, Pelle Larsson, Bam Adebayo",22,30.75

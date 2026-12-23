@@ -13,7 +13,7 @@ from src.optimizer.classic import optimize_classic
 # LINEUP EXPERIMENT SETTINGS
 # ============================================================
 
-SLATE_DATE = "2026_11_28"
+SLATE_DATE = "2026_12_23"
 
 PROJECTIONS_FILE = (
     f"data/dk_projections/projections_{SLATE_DATE}_Main.pkl"
@@ -21,16 +21,16 @@ PROJECTIONS_FILE = (
 
 NUM_LINEUPS = 3
 MAX_PLAYER_OVERLAP = 5
-MAX_PLAYERS_PER_TEAM = 8
-MAX_PLAYERS_PER_MATCHUP = 8
+MAX_PLAYERS_PER_TEAM = 2
+MAX_PLAYERS_PER_MATCHUP = 3
 MIN_PLAYER_SALARY = 3500
 MIN_PLAYER_MINUTES = 22
 
 EXCLUDE_QUESTIONABLE = True
 
 EXCLUDED_PLAYERS = [
-    "Kelly Oubre Jr.",
-    "Noah Clowney",
+    #"Kelly Oubre Jr.",
+    #"Noah Clowney",
 
     #"Meleek Thomas",
     #"Terrence Shannon Jr.",

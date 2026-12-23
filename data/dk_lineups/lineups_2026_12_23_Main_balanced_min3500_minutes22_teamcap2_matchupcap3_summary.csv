@@ -1,0 +1,4 @@
+Lineup,Strategy,Min Salary,Max Players Per Team,Salary,Projected Points,Avg Player STD,Lineup STD Proxy,Players,Min Minutes,Avg Lineup Minutes
+1,balanced,3500,2,50000,265.89,9.08,26.61,"LaMelo Ball, Pelle Larsson, Klay Thompson, OG Anunoby, Karl-Anthony Towns, Jalen Green, John Collins, Derrick White",22,30.8
+2,balanced,3500,2,50000,265.72,10.16,30.31,"LaMelo Ball, Jalen Green, Mikal Bridges, Collin Murray-Boyles, Bam Adebayo, Derrick White, Pelle Larsson, OG Anunoby",22,32.22
+3,balanced,3500,2,50000,265.28,10.05,29.51,"Mikel Brown Jr., Jalen Green, Mikal Bridges, John Collins, Bam Adebayo, Klay Thompson, Collin Murray-Boyles, Karl-Anthony Towns",22,31.15
