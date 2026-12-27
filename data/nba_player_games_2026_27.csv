@@ -9739,7 +9739,7 @@ GAME_ID,GAME_DATE,MATCHUP,PLAYER_ID,PLAYER_NAME,TEAM,MIN,PTS,FGM,FGA,FG3M,FG3A,F
 401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,6578,Harrison Barnes,SA,3,0,0,1,0,0,0,2,1,0,0,0,0,1,0,0,2,1.25,0,0,0.0,1.25
 401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,5107968,Ja'Kobi Gillespie,SA,13,2,0,1,0,1,2,2,0,2,1,0,0,0,0,0,-6,4.5,0,0,0.0,4.5
 401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,3134916,Jordan McLaughlin,SA,4,0,0,0,0,0,0,0,0,2,0,1,0,0,0,0,5,5.0,0,0,0.0,5.0
-401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,4592479,Julian Champagnie,SA,32,11,4,7,2,5,1,2,7,2,1,2,0,1,6,0,4,27.25,0,0,0.0,27.25
+401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,4592479,Julian Champagnie,SA,32,11,4,7,2,5,1,2,6,2,1,2,0,0,6,0,4,26.0,0,0,0.0,26.0
 401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,3064560,Luke Kornet,SA,4,0,0,2,0,1,0,0,1,0,1,0,0,1,0,0,-9,0.75,0,0,0.0,0.75
 401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,4845367,Stephon Castle,SA,33,14,4,10,3,6,3,6,1,7,3,2,0,0,1,3,11,29.75,0,0,0.0,29.75
 401910176,2026-12-23,San Antonio Spurs at Brooklyn Nets,5105809,Tarris Reed Jr.,SA,10,3,1,2,0,0,1,2,1,0,0,0,0,1,0,3,5,4.25,0,0,0.0,4.25
@@ -9845,19 +9845,19 @@ GAME_ID,GAME_DATE,MATCHUP,PLAYER_ID,PLAYER_NAME,TEAM,MIN,PTS,FGM,FGA,FG3M,FG3A,F
 401910180,2026-12-23,Toronto Raptors at Memphis Grizzlies,4279143,Tyreke Key,TOR,18,3,0,3,0,2,3,4,2,1,1,2,0,2,0,2,-17,10.5,0,0,0.0,10.5
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4397475,AJ Green,MIL,32,12,3,10,3,10,3,3,5,2,1,0,0,0,5,2,-2,22.25,0,0,0.0,22.25
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,5214989,Bogoljub Markovic,MIL,7,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,-3,1.25,0,0,0.0,1.25
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,5082206,Brayden Burries,MIL,36,15,5,18,1,6,4,6,7,2,2,3,1,4,3,3,-13,34.25,0,0,0.0,34.25
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,5082206,Brayden Burries,MIL,36,15,5,18,1,6,4,6,7,2,2,3,1,4,3,3,-14,34.25,0,0,0.0,34.25
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4277922,Jericho Sims,MIL,14,2,1,1,0,0,0,0,1,2,1,0,0,0,1,2,-8,5.75,0,0,0.0,5.75
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,5105623,Kel'el Ware,MIL,33,19,8,13,1,4,2,2,19,2,1,2,2,6,13,4,1,53.75,1,0,1.5,55.25
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,3134907,Kyle Kuzma,MIL,31,23,10,19,1,5,2,3,6,4,4,2,0,3,3,1,0,39.0,0,0,0.0,39.0
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4997526,Ousmane Dieng,MIL,23,0,0,3,0,1,0,0,1,4,1,0,0,1,0,0,-15,6.75,0,0,0.0,6.75
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4397233,Pete Nance,MIL,26,4,1,6,1,5,1,2,3,1,1,1,0,1,2,6,2,11.25,0,0,0.0,11.25
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4591725,Ryan Rollins,MIL,37,21,9,24,2,9,1,1,5,4,2,2,0,2,3,4,-6,37.25,0,0,0.0,37.25
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4397002,Ayo Dosunmu,MIN,36,14,7,15,0,4,0,0,2,6,1,2,0,0,2,4,9,29.0,0,0,0.0,29.0
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4591725,Ryan Rollins,MIL,37,21,9,24,2,9,1,1,5,4,2,2,0,2,3,4,-1,37.25,0,0,0.0,37.25
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4397002,Ayo Dosunmu,MIN,36,14,7,15,0,4,0,0,2,6,1,2,0,0,2,4,3,29.0,0,0,0.0,29.0
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4592492,Bones Hyland,MIN,19,16,5,14,4,11,2,3,3,1,1,2,0,1,2,2,4,26.75,0,0,0.0,26.75
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4431671,Jaden McDaniels,MIN,36,9,4,14,0,6,1,2,6,2,1,0,1,0,6,5,6,21.0,0,0,0.0,21.0
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4432247,Jaylen Clark,MIN,14,0,0,3,0,2,0,0,5,1,1,0,0,2,3,1,5,7.25,0,0,0.0,7.25
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4433247,Jonathan Kuminga,MIN,37,23,9,14,2,4,3,5,8,2,3,2,0,1,7,2,3,39.5,0,0,0.0,39.5
-401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4432816,LaMelo Ball,MIN,31,11,5,11,1,5,0,0,5,8,6,0,0,0,5,2,10,26.75,0,0,0.0,26.75
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4431671,Jaden McDaniels,MIN,36,9,4,14,0,6,1,2,6,2,1,0,1,0,6,5,5,21.0,0,0,0.0,21.0
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4432247,Jaylen Clark,MIN,18,0,0,3,0,2,0,0,5,1,1,0,0,2,3,1,0,7.25,0,0,0.0,7.25
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4433247,Jonathan Kuminga,MIN,37,23,9,14,2,4,3,5,8,2,3,2,0,1,7,2,-2,39.5,0,0,0.0,39.5
+401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,4432816,LaMelo Ball,MIN,27,11,5,11,1,5,0,0,5,8,6,0,0,0,5,2,11,26.75,0,0,0.0,26.75
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,5157587,Rocco Zikarsky,MIN,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-5,0.0,0,0,0.0,0.0
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,3032976,Rudy Gobert,MIN,40,23,9,10,0,0,5,18,18,3,0,1,2,8,10,0,19,56.0,1,0,1.5,57.5
 401910181,2026-12-23,Minnesota Timberwolves at Milwaukee Bucks,3136196,Trey Lyles,MIN,20,8,3,7,2,5,0,0,3,0,0,0,0,3,0,1,5,12.75,0,0,0.0,12.75
@@ -10093,3 +10093,175 @@ GAME_ID,GAME_DATE,MATCHUP,PLAYER_ID,PLAYER_NAME,TEAM,MIN,PTS,FGM,FGA,FG3M,FG3A,F
 401909101,2026-12-25,Denver Nuggets at Golden State Warriors,3975,Stephen Curry,GS,30,23,6,13,4,10,7,7,3,2,6,0,1,0,3,2,-23,30.75,0,0,0.0,30.75
 401909101,2026-12-25,Denver Nuggets at Golden State Warriors,4897262,Will Richard,GS,14,0,0,2,0,0,0,0,2,2,0,1,1,2,0,0,-15,9.5,0,0,0.0,9.5
 401909101,2026-12-25,Denver Nuggets at Golden State Warriors,5175737,Yaxel Lendeborg,GS,36,15,6,11,1,4,2,4,7,8,2,1,0,3,4,1,18,37.25,0,0,0.0,37.25
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4683021,Deni Avdija,POR,34,9,3,11,0,3,3,5,6,4,3,2,1,1,5,4,-17,27.0,0,0,0.0,27.0
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5105565,Donovan Clingan,POR,24,22,11,18,0,2,0,0,14,1,0,1,4,6,8,4,-2,51.0,1,0,1.5,52.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4277843,Gary Trent Jr.,POR,11,0,0,7,0,4,0,0,2,0,0,1,0,1,1,2,-13,4.5,0,0,0.0,4.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4279888,Ja Morant,POR,36,35,12,26,3,8,8,9,8,9,6,0,0,3,5,1,-4,57.0,0,0,0.0,57.0
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4703889,Jayson Kent,POR,14,3,1,3,1,2,0,0,1,0,0,1,0,1,0,1,6,6.75,0,0,0.0,6.75
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,3995,Jrue Holiday,POR,29,13,3,9,2,5,5,5,4,4,3,5,0,1,3,1,2,33.5,0,0,0.0,33.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4066211,Robert Williams III,POR,17,6,3,3,0,0,0,0,10,1,1,0,1,5,5,3,-4,21.5,0,0,0.0,21.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4683678,Scoot Henderson,POR,25,9,2,11,2,7,3,4,3,0,2,1,0,2,1,1,-12,14.75,0,0,0.0,14.75
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5081727,Sidy Cissoko,POR,12,0,0,2,0,0,0,0,2,1,1,1,0,2,0,3,-6,5.5,0,0,0.0,5.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4431736,Toumani Camara,POR,35,16,7,17,2,9,0,1,7,2,1,2,0,1,6,3,-1,32.25,0,0,0.0,32.25
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5217746,Yang Hansen,POR,3,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1.5,0,0,0.0,1.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5142718,AJ Dybantsa,WSH,34,25,5,9,0,3,15,16,3,5,4,2,2,0,3,4,-1,42.25,0,0,0.0,42.25
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5160992,Alex Sarr,WSH,32,24,10,18,4,7,0,3,10,0,1,4,4,3,7,2,1,54.0,1,0,1.5,55.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5104155,Bilal Coulibaly,WSH,19,0,0,5,0,3,0,0,1,4,2,1,1,0,1,3,-5,10.25,0,0,0.0,10.25
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4845374,Bub Carrington,WSH,23,9,3,8,3,7,0,0,2,5,0,1,0,0,2,1,-8,22.5,0,0,0.0,22.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4278129,Deandre Ayton,WSH,15,8,4,4,0,0,0,0,5,2,1,0,1,1,4,3,8,18.75,0,0,0.0,18.75
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5105841,Felix Okpara,WSH,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0.0,0,0,0.0,0.0
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5106708,John Ukomadu,WSH,17,7,2,4,0,2,3,4,6,1,1,1,2,3,3,4,10,21.5,0,0,0.0,21.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,4277905,Trae Young,WSH,34,13,3,8,1,2,6,6,5,10,4,4,0,0,5,2,14,40.75,1,0,1.5,42.25
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5238230,Tre Johnson,WSH,23,13,5,11,3,7,0,0,2,2,1,0,0,1,1,1,14,19.5,0,0,0.0,19.5
+401910187,2026-12-26,Portland Trail Blazers at Washington Wizards,5144126,Will Riley,WSH,42,24,9,16,4,5,2,2,9,2,4,2,2,1,8,3,16,46.25,0,0,0.0,46.25
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4280151,Corey Kispert,ATL,18,0,0,8,0,5,0,0,2,2,0,0,0,0,2,1,-9,5.5,0,0,0.0,5.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,2578185,Dorian Finney-Smith,ATL,8,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0.0,0.0
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4869342,Dyson Daniels,ATL,35,22,10,16,2,4,0,0,14,4,1,3,0,5,9,1,-5,52.0,1,0,1.5,53.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,3146557,Jock Landale,ATL,15,5,2,4,0,1,1,1,3,1,0,0,0,1,2,3,-1,10.25,0,0,0.0,10.25
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,5149077,Kingston Flemings,ATL,35,12,6,11,0,1,0,0,1,8,2,2,0,0,1,2,6,28.25,0,0,0.0,28.25
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4397020,Luguentz Dort,ATL,33,19,7,12,4,7,1,1,2,0,0,1,0,0,2,3,1,25.5,0,0,0.0,25.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4278039,Nickeil Alexander-Walker,ATL,31,12,4,15,1,8,3,4,4,4,0,2,2,0,4,1,2,31.5,0,0,0.0,31.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4431680,Onyeka Okongwu,ATL,33,29,11,16,3,5,4,4,8,3,3,0,1,4,4,4,-1,45.5,0,0,0.0,45.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4431941,RayJ Dennis,ATL,13,2,1,4,0,2,0,0,2,2,2,0,0,0,2,3,-10,6.5,0,0,0.0,6.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,5106262,Zuby Ejiofor,ATL,20,6,3,7,0,3,0,0,3,3,0,1,0,1,2,0,-3,16.25,0,0,0.0,16.25
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4433287,Brandon Miller,CHA,36,19,7,15,2,4,3,3,5,7,3,0,0,3,2,0,6,35.25,0,0,0.0,35.25
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,5060701,Christian Anderson,CHA,26,6,2,7,2,5,0,0,1,1,1,1,0,0,1,1,2,11.25,0,0,0.0,11.25
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,3032979,Dennis Schroder,CHA,33,20,7,12,3,6,3,3,2,5,2,0,0,0,2,1,-9,30.5,0,0,0.0,30.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4066218,Grant Williams,CHA,24,3,1,8,1,3,0,0,3,1,2,0,1,1,2,3,6,9.75,0,0,0.0,9.75
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,5281370,Hannes Steinbach,CHA,16,6,2,3,0,0,2,2,5,0,1,0,1,1,4,0,5,13.75,0,0,0.0,13.75
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4396971,Naz Reid,CHA,34,31,12,18,3,7,4,7,10,3,3,1,0,2,8,3,-2,50.0,1,0,1.5,51.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,2583632,Royce O'Neale,CHA,14,8,3,5,2,4,0,0,0,1,0,1,0,0,0,1,0,12.5,0,0,0.0,12.5
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4576060,Ryan Kalkbrenner,CHA,26,3,1,1,1,1,0,0,5,4,2,0,0,1,4,3,-10,14.75,0,0,0.0,14.75
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,4602025,Sion James,CHA,20,15,5,6,3,4,2,2,2,1,1,2,0,0,2,1,7,24.0,0,0,0.0,24.0
+401910188,2026-12-26,Charlotte Hornets at Atlanta Hawks,5211176,Tidjane Salaun,CHA,12,0,0,5,0,3,0,0,4,2,0,0,1,1,3,0,15,10.0,0,0,0.0,10.0
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4396909,Aaron Nesmith,IND,34,18,4,6,4,5,6,7,1,3,3,0,0,0,1,5,12,24.25,0,0,0.0,24.25
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4395712,Andrew Nembhard,IND,31,10,4,16,1,7,1,2,4,6,1,2,0,1,3,0,-2,28.0,0,0,0.0,28.0
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4683935,Blake Wesley,IND,14,5,1,2,1,1,2,2,0,0,0,0,1,0,0,1,-8,7.5,0,0,0.0,7.5
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4017837,Ivica Zubac,IND,34,14,6,9,0,0,2,4,14,2,3,1,0,4,10,6,-1,35.0,1,0,1.5,36.5
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4398207,Jalen Slawson,IND,7,3,1,2,1,2,0,0,3,0,0,0,1,1,2,1,0,9.25,0,0,0.0,9.25
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,5157066,Johnny Furphy,IND,12,9,4,6,0,1,1,3,5,0,1,2,0,0,5,1,2,18.75,0,0,0.0,18.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,3133603,Kelly Oubre Jr.,IND,30,18,5,8,2,3,6,6,8,0,1,1,0,3,5,2,2,30.5,0,0,0.0,30.5
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,2580365,Larry Nance Jr.,IND,12,5,2,3,1,2,0,0,3,0,1,0,1,0,3,2,2,10.75,0,0,0.0,10.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4278355,Obi Toppin,IND,17,6,1,4,1,2,3,4,2,1,1,0,0,0,2,1,2,10.0,0,0,0.0,10.0
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,3149673,Pascal Siakam,IND,34,20,6,16,2,7,6,6,5,8,4,0,1,1,4,2,5,39.25,0,0,0.0,39.25
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,2530530,T.J. McConnell,IND,17,10,5,10,0,0,0,0,3,4,0,1,1,1,2,0,6,23.75,0,0,0.0,23.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4873138,Ace Bailey,UTAH,33,13,6,17,1,7,0,0,9,2,2,1,1,6,3,2,-6,30.75,0,0,0.0,30.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,5105839,Brice Sensabaugh,UTAH,21,7,3,4,1,1,0,0,1,3,1,1,0,0,1,1,-15,14.75,0,0,0.0,14.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4432174,Cam Thomas,UTAH,24,18,7,14,2,5,2,4,2,5,1,0,0,1,1,4,15,28.5,0,0,0.0,28.5
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4683766,Isaiah Collier,UTAH,6,4,2,3,0,0,0,0,1,1,0,0,0,0,1,0,1,6.75,0,0,0.0,6.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4277961,Jaren Jackson Jr.,UTAH,22,15,5,10,2,3,3,5,4,1,0,0,0,0,4,5,-1,22.5,0,0,0.0,22.5
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4397077,Jaxson Hayes,UTAH,26,12,5,7,0,0,2,2,6,1,0,0,1,1,5,4,-3,23.0,0,0,0.0,23.0
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4065663,Josh Okogie,UTAH,15,3,1,5,1,5,0,0,5,1,0,0,1,1,4,1,0,13.25,0,0,0.0,13.25
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4433627,Keyonte George,UTAH,35,17,6,16,2,7,3,3,3,8,4,0,0,0,3,4,-5,31.75,0,0,0.0,31.75
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4066336,Lauri Markkanen,UTAH,37,19,5,10,3,7,6,6,8,2,1,1,0,1,7,2,-7,35.0,0,0,0.0,35.0
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,4277919,Mo Bamba,UTAH,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0.0,0.0
+401910189,2026-12-26,Indiana Pacers at Utah Jazz,3133602,Svi Mykhailiuk,UTAH,21,6,2,7,2,6,0,0,0,0,1,0,1,0,0,0,1,8.5,0,0,0.0,8.5
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,5107173,Danny Wolf,BKN,29,0,0,5,0,5,0,0,4,2,0,1,0,0,4,5,4,10.0,0,0,0.0,10.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4432194,Day'Ron Sharpe,BKN,29,6,2,4,0,0,2,2,8,5,0,0,1,3,5,5,8,25.5,0,0,0.0,25.5
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,5175643,Egor Demin,BKN,17,9,1,5,1,4,6,6,0,2,2,0,0,0,0,0,-4,11.5,0,0,0.0,11.5
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4702670,Grant Nelson,BKN,15,1,0,2,0,0,1,2,6,2,1,1,0,5,1,4,-6,13.0,0,0,0.0,13.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4277956,Jordan Poole,BKN,4,2,0,1,0,1,2,2,0,0,1,0,0,0,0,0,-5,1.5,0,0,0.0,1.5
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4870564,Joshua Jefferson,BKN,5,3,1,2,1,2,0,0,1,0,0,0,0,0,1,1,-1,4.75,0,0,0.0,4.75
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,3064514,Julius Randle,BKN,39,33,12,24,3,8,6,7,9,3,2,1,0,3,6,2,9,51.25,0,0,0.0,51.25
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,5101761,Mikel Brown Jr.,BKN,31,23,7,16,5,10,4,5,6,4,4,1,0,1,5,2,5,39.0,0,0,0.0,39.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,3150844,Moritz Wagner,BKN,4,0,0,0,0,0,0,0,1,2,1,0,0,1,0,1,1,3.75,0,0,0.0,3.75
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4712896,Noah Clowney,BKN,9,0,0,2,0,2,0,0,0,0,0,0,0,0,0,1,-6,0.0,0,0,0.0,0.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4397688,Trey Murphy III,BKN,35,27,8,12,4,7,7,7,5,3,3,1,2,1,4,4,14,44.25,0,0,0.0,44.25
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,5105626,Tyler Bilodeau,BKN,23,9,3,9,2,6,1,2,5,1,0,0,0,2,3,3,-4,17.75,0,0,0.0,17.75
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4576086,Bryce McGowens,NO,18,0,0,3,0,1,0,0,2,0,3,1,1,1,1,2,-2,5.0,0,0,0.0,5.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,3442,DeAndre Jordan,NO,17,2,1,2,0,0,0,2,7,0,0,1,0,2,5,2,-5,12.75,0,0,0.0,12.75
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4869780,Derik Queen,NO,15,8,2,2,0,0,4,6,5,2,2,0,0,1,4,3,2,16.25,0,0,0.0,16.25
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4277813,Herbert Jones,NO,19,3,1,2,0,1,1,2,0,0,1,0,0,0,0,2,3,2.5,0,0,0.0,2.5
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4437244,Jalen Green,NO,19,11,3,8,1,2,4,4,1,0,1,0,0,0,1,0,-5,12.25,0,0,0.0,12.25
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,5144091,Jeremiah Fears,NO,32,15,4,11,0,2,7,8,5,4,1,0,0,2,3,5,-4,26.75,0,0,0.0,26.75
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4278104,Michael Porter Jr.,NO,32,19,5,17,1,7,8,8,9,3,1,1,0,1,8,2,0,36.75,0,0,0.0,36.75
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4397136,Saddiq Bey,NO,25,17,5,10,2,6,5,5,8,2,0,2,0,2,6,4,3,35.0,0,0,0.0,35.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4431675,Trendon Watford,NO,7,0,0,0,0,0,0,0,0,0,1,0,0,0,0,3,-3,-0.5,0,0,0.0,-0.5
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,5061589,Yves Missi,NO,17,6,3,4,0,0,0,0,6,0,1,0,2,4,2,1,0,17.0,0,0,0.0,17.0
+401910190,2026-12-26,New Orleans Pelicans at Brooklyn Nets,4395628,Zion Williamson,NO,39,29,12,23,1,1,4,7,4,4,1,3,0,3,1,3,-4,46.0,0,0,0.0,46.0
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4712849,Anthony Black,ORL,37,18,6,17,1,7,5,7,7,6,7,3,2,3,4,3,1,42.75,0,0,0.0,42.75
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4066320,Desmond Bane,ORL,38,29,9,16,3,9,8,8,2,6,2,0,1,1,1,3,21,43.0,0,0,0.0,43.0
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4432165,Jalen Suggs,ORL,33,8,2,15,1,7,3,3,7,3,5,4,0,0,7,5,8,27.25,0,0,0.0,27.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4278572,Jamal Cain,ORL,11,5,2,3,1,2,0,0,5,1,0,0,2,1,4,1,8,17.25,0,0,0.0,17.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,3133635,Jevon Carter,ORL,17,0,0,3,0,3,0,0,1,0,0,1,0,0,1,0,-5,3.25,0,0,0.0,3.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4397140,Kevin Porter Jr.,ORL,5,3,1,1,1,1,0,0,2,0,3,1,0,1,1,1,2,6.5,0,0,0.0,6.5
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,6478,Nikola Vucevic,ORL,28,7,3,8,1,3,0,0,12,4,1,0,1,3,9,3,0,30.0,0,0,0.0,30.0
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4702382,Tristan da Silva,ORL,35,17,6,13,3,8,2,2,3,0,4,1,0,1,2,1,-2,22.25,0,0,0.0,22.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4277847,Wendell Carter Jr.,ORL,36,7,3,7,1,3,0,0,12,4,2,0,2,5,7,2,17,31.5,0,0,0.0,31.5
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4702656,Alijah Martin,TOR,15,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,-12,2.75,0,0,0.0,2.75
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,5149115,Allen Graves,TOR,29,9,4,10,1,4,0,0,7,0,2,2,0,5,2,2,0,21.25,0,0,0.0,21.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,5093267,Collin Murray-Boyles,TOR,27,12,5,8,1,2,1,1,9,2,3,4,2,2,7,4,-25,37.25,0,0,0.0,37.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4395724,Immanuel Quickley,TOR,35,17,7,22,0,9,3,4,5,6,5,4,0,2,3,2,7,37.75,0,0,0.0,37.75
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4684272,Ja'Kobe Walter,TOR,37,5,1,10,1,8,2,4,1,3,1,1,0,0,1,1,-10,12.75,0,0,0.0,12.75
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,3134908,Jakob Poeltl,TOR,24,5,2,8,0,0,1,2,9,0,0,0,1,2,7,1,-3,18.25,0,0,0.0,18.25
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4432241,Jamal Shead,TOR,17,0,0,3,0,1,0,0,2,4,3,1,0,1,1,0,-10,9.0,0,0,0.0,9.0
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4397784,Malachi Smith,TOR,11,4,2,4,0,1,0,0,0,1,0,1,0,0,0,1,3,7.5,0,0,0.0,7.5
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4432586,Nate Bittle,TOR,7,4,2,3,0,1,0,0,2,0,0,1,2,0,2,1,9,12.5,0,0,0.0,12.5
+401910191,2026-12-26,Toronto Raptors at Orlando Magic,4395625,RJ Barrett,TOR,38,28,12,21,1,5,3,6,9,5,2,0,0,2,7,4,-9,46.25,0,0,0.0,46.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,2990984,Buddy Hield,CHI,17,8,3,10,2,7,0,0,1,1,1,0,0,0,1,2,-5,11.25,0,0,0.0,11.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,5095151,Caleb Wilson,CHI,22,8,3,8,0,4,2,6,4,2,0,0,2,1,3,2,-11,20.0,0,0,0.0,20.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4432822,Isaac Okoro,CHI,27,3,1,2,1,2,0,0,1,1,0,1,0,0,1,2,-4,8.25,0,0,0.0,8.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4871145,Josh Giddey,CHI,32,11,5,12,0,3,1,4,7,9,4,0,0,2,5,1,-3,31.25,0,0,0.0,31.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4711294,Matas Buzelis,CHI,27,15,5,7,1,3,4,5,8,6,5,1,1,0,8,4,-3,36.0,0,0,0.0,36.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4278067,Nic Claxton,CHI,35,18,7,7,0,0,4,10,15,1,1,0,0,5,10,3,-5,37.75,1,0,1.5,39.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,5242496,Noa Essengue,CHI,12,7,3,5,0,2,1,1,2,0,1,0,0,1,1,0,-2,9.0,0,0,0.0,9.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,2595516,Norman Powell,CHI,31,21,9,17,1,4,2,3,1,0,1,1,1,0,1,4,-2,26.25,0,0,0.0,26.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4395626,Tre Jones,CHI,24,15,5,10,0,1,5,5,5,4,0,0,0,2,3,1,-8,27.25,0,0,0.0,27.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4066650,Zach Collins,CHI,12,0,0,2,0,1,0,0,5,3,1,0,0,2,3,2,-2,10.25,0,0,0.0,10.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4684742,Ausar Thompson,DET,24,12,5,10,0,1,2,2,3,5,0,2,1,1,2,4,-3,29.25,0,0,0.0,29.25
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,5107199,Daniss Jenkins,DET,37,9,3,11,0,3,3,3,4,13,1,1,0,0,4,2,20,35.0,0,0,0.0,35.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,3157465,Duncan Robinson,DET,31,16,4,11,4,8,4,4,2,2,1,1,0,0,2,4,9,25.0,0,0,0.0,25.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,5258459,Ebuka Okorie,DET,13,8,4,5,0,0,0,0,0,0,0,0,0,0,0,2,-10,8.0,0,0,0.0,8.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4395702,Isaiah Joe,DET,32,28,10,17,7,13,1,1,0,3,1,1,0,0,0,3,6,37.5,0,0,0.0,37.5
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,2596112,Javonte Green,DET,7,3,1,3,0,2,1,1,0,0,0,0,1,0,0,0,-4,5.0,0,0,0.0,5.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,3908845,John Collins,DET,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0.0,0.0
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4066372,Kevin Huerter,DET,29,7,3,10,1,7,0,0,1,3,1,1,0,0,1,3,10,14.75,0,0,0.0,14.75
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4278562,Paul Reed,DET,21,8,2,7,0,0,4,4,5,3,0,2,1,2,3,4,7,24.75,0,0,0.0,24.75
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4683771,Ronald Holland II,DET,23,16,7,8,1,1,1,4,8,1,1,1,2,2,6,3,6,33.5,0,0,0.0,33.5
+401910192,2026-12-26,Detroit Pistons at Chicago Bulls,4397882,Tolu Smith,DET,24,8,3,4,0,0,2,6,9,0,1,0,0,1,8,5,4,18.75,0,0,0.0,18.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,3138160,Caleb Martin,DAL,34,13,4,7,2,4,3,3,4,3,1,0,1,0,4,4,7,25.0,0,0,0.0,25.0
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,5041939,Cooper Flagg,DAL,40,41,13,23,0,4,15,16,7,15,6,1,1,0,7,1,8,73.25,1,0,1.5,74.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4278049,Daniel Gafford,DAL,34,11,4,7,0,1,3,4,7,0,3,1,2,2,5,2,11,24.25,0,0,0.0,24.25
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4432582,Max Christie,DAL,22,11,4,5,3,4,0,0,3,0,1,0,0,0,3,0,10,15.75,0,0,0.0,15.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4873153,Morez Johnson Jr.,DAL,30,8,4,7,0,0,0,0,10,2,1,0,0,4,6,3,-1,23.0,0,0,0.0,23.0
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4701208,Moussa Cisse,DAL,2,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1.5,0,0,0.0,1.5
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4278594,Naji Marshall,DAL,15,10,3,6,1,3,3,5,1,1,0,1,0,0,1,0,4,15.25,0,0,0.0,15.25
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4593125,Santi Aldama,DAL,26,18,6,8,3,4,3,3,3,2,3,0,0,2,1,1,5,24.75,0,0,0.0,24.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,5279129,Sergio de Larrea,DAL,9,2,1,2,0,1,0,0,2,2,1,0,0,1,1,2,-1,7.0,0,0,0.0,7.0
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4896372,Walter Clayton Jr.,DAL,8,0,0,1,0,0,0,0,0,2,1,0,0,0,0,0,5,2.5,0,0,0.0,2.5
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,5211175,Zaccharie Risacher,DAL,20,3,1,5,1,2,0,0,2,1,0,0,0,1,1,2,-8,7.5,0,0,0.0,7.5
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4278585,Collin Gillespie,PHX,27,14,5,12,4,10,0,0,3,5,1,1,1,1,2,1,-5,30.75,0,0,0.0,30.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,3907497,Dejounte Murray,PHX,22,9,4,11,1,4,0,0,0,1,2,2,0,0,0,0,-2,14.0,0,0,0.0,14.0
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,3136193,Devin Booker,PHX,38,31,11,19,4,10,5,8,5,4,2,1,1,0,5,5,2,48.25,0,0,0.0,48.25
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4278402,Jordan Goodwin,PHX,26,16,6,10,3,7,1,2,3,2,0,1,0,3,0,5,-6,26.25,0,0,0.0,26.25
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,5203685,Khaman Maluach,PHX,18,10,3,7,0,0,4,4,6,0,0,0,1,3,3,5,-9,19.5,0,0,0.0,19.5
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,3913174,Luke Kennard,PHX,15,2,1,5,0,4,0,0,2,0,1,0,0,2,0,3,-13,4.0,0,0,0.0,4.0
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4066383,Miles Bridges,PHX,38,16,7,13,2,4,0,0,5,4,0,1,0,1,4,2,2,31.25,0,0,0.0,31.25
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4601023,Oso Ighodaro,PHX,29,4,2,4,0,0,0,2,1,2,3,3,0,1,0,2,3,12.75,0,0,0.0,12.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,5105977,Rasheer Fleming,PHX,4,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,3,0.75,0,0,0.0,0.75
+401910193,2026-12-26,Phoenix Suns at Dallas Mavericks,4888725,Ryan Dunn,PHX,23,7,3,5,1,2,0,0,5,2,1,1,1,3,2,4,-15,20.25,0,0,0.0,20.25
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,3064290,Aaron Gordon,LAC,22,10,4,10,0,1,2,2,6,3,2,0,0,3,3,0,-5,21.0,0,0,0.0,21.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5075626,Baba Miller,LAC,30,10,4,8,1,2,1,2,10,0,3,0,1,1,9,2,-13,23.5,1,0,1.5,25.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,3913176,Brandon Ingram,LAC,29,19,5,12,2,3,7,8,1,0,3,0,0,1,0,1,-17,19.75,0,0,0.0,19.75
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,3448,Brook Lopez,LAC,22,14,3,10,1,6,7,8,2,0,0,2,2,1,1,2,-2,25.0,0,0,0.0,25.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4845363,Cam Christie,LAC,9,2,1,4,0,2,0,0,1,1,0,1,0,1,0,0,3,6.75,0,0,0.0,6.75
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5106258,Gradey Dick,LAC,20,7,3,7,0,2,1,1,6,2,1,0,1,2,4,3,-13,19.0,0,0,0.0,19.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4398390,Jalen Pickett,LAC,25,7,2,5,2,4,1,2,3,7,1,2,1,0,3,1,-6,27.75,0,0,0.0,27.75
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5254165,Keaton Wagler,LAC,17,7,1,4,0,2,5,6,4,1,1,0,1,2,2,5,-8,15.0,0,0,0.0,15.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4702352,Kobe Sanders,LAC,18,4,1,4,1,2,1,2,2,2,2,0,0,1,1,3,-13,9.0,0,0,0.0,9.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4065778,Max Strus,LAC,20,5,1,5,0,4,3,3,3,2,3,1,0,0,3,1,-16,12.25,0,0,0.0,12.25
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5105832,Nick Martinelli,LAC,7,6,3,5,0,1,0,1,2,0,0,0,1,1,1,1,-1,10.5,0,0,0.0,10.5
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5108024,Yanic Konan Niederhauser,LAC,14,7,2,3,0,0,3,6,5,2,1,0,0,2,3,3,-18,15.75,0,0,0.0,15.75
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4431690,Zeke Nnaji,LAC,7,2,1,3,0,1,0,0,3,0,0,0,1,1,2,1,-1,7.75,0,0,0.0,7.75
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4433083,Cam Spencer,MEM,31,20,7,14,3,7,3,3,4,11,0,3,0,2,2,2,16,49.0,1,0,1.5,50.5
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5041935,Cameron Boozer,MEM,20,11,3,9,1,4,4,5,6,1,2,0,0,0,6,2,2,19.5,0,0,0.0,19.5
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4903027,Cedric Coward,MEM,28,15,5,14,2,8,3,3,6,6,2,0,0,0,6,3,14,31.5,0,0,0.0,31.5
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4432810,Isaiah Stewart,MEM,12,4,2,3,0,1,0,0,1,0,1,1,0,1,0,1,-4,6.75,0,0,0.0,6.75
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4781746,Javon Small,MEM,19,5,2,4,1,3,0,0,2,4,0,1,0,0,2,2,5,16.0,0,0,0.0,16.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,5112087,Jaylen Wells,MEM,25,4,2,5,0,2,0,0,5,2,0,0,0,1,4,3,6,13.25,0,0,0.0,13.25
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,2991070,Jerami Grant,MEM,19,7,1,1,0,0,5,7,4,2,1,2,2,0,4,0,12,22.5,0,0,0.0,22.5
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4594326,Kris Murray,MEM,24,4,2,5,0,3,0,0,3,3,2,1,0,0,3,2,25,13.25,0,0,0.0,13.25
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4595400,Olivier-Maxence Prosper,MEM,4,2,0,1,0,1,2,2,0,0,0,0,0,0,0,0,0,2.0,0,0,0.0,2.0
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4431785,Scotty Pippen Jr.,MEM,23,18,8,14,2,4,0,0,3,1,0,2,0,0,3,3,8,28.25,0,0,0.0,28.25
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4684806,Taylor Hendricks,MEM,19,23,10,15,0,2,3,4,4,1,0,0,0,1,3,4,11,29.5,0,0,0.0,29.5
+401910194,2026-12-26,Memphis Grizzlies at LA Clippers,4600663,Zach Edey,MEM,17,9,3,5,0,0,3,5,4,0,1,0,3,1,3,6,15,19.5,0,0,0.0,19.5
