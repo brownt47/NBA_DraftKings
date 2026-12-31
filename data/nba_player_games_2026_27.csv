@@ -10825,3 +10825,132 @@ GAME_ID,GAME_DATE,MATCHUP,PLAYER_ID,PLAYER_NAME,TEAM,MIN,PTS,FGM,FGA,FG3M,FG3A,F
 401910219,2026-12-29,Houston Rockets at Los Angeles Lakers,4278580,Sandro Mamukelashvili,LAL,20,8,4,7,0,3,0,1,5,2,2,0,0,1,4,0,-2,16.25,0,0,0.0,16.25
 401910219,2026-12-29,Houston Rockets at Los Angeles Lakers,4433136,Walker Kessler,LAL,33,13,5,6,0,0,3,4,14,3,3,0,3,6,8,3,14,39.5,1,0,1.5,41.0
 401910219,2026-12-29,Houston Rockets at Los Angeles Lakers,4433137,Ziaire Williams,LAL,16,2,0,3,0,3,2,2,1,0,0,0,1,0,1,3,2,5.25,0,0,0.0,5.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4684742,Ausar Thompson,DET,23,10,4,7,0,0,2,2,6,5,2,1,3,1,5,2,18,32.0,0,0,0.0,32.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4700852,Chaz Lanier,DET,6,3,1,3,1,3,0,0,1,0,0,0,0,0,1,2,-3,4.75,0,0,0.0,4.75
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,5107199,Daniss Jenkins,DET,33,15,5,12,3,8,2,2,4,7,1,0,0,1,3,0,26,31.5,0,0,0.0,31.5
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,3157465,Duncan Robinson,DET,26,11,4,9,3,7,0,0,1,0,2,0,3,0,1,4,22,18.75,0,0,0.0,18.75
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,5258459,Ebuka Okorie,DET,17,12,4,7,2,3,2,2,0,5,1,0,0,0,0,1,-5,20.0,0,0,0.0,20.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4395702,Isaiah Joe,DET,31,20,5,11,1,5,9,9,4,4,2,4,0,0,4,2,20,38.5,0,0,0.0,38.5
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4433621,Jalen Duren,DET,16,12,3,7,0,1,6,9,11,1,1,1,0,4,7,4,9,28.75,1,0,1.5,30.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,2596112,Javonte Green,DET,7,6,2,4,2,3,0,0,0,0,0,0,0,0,0,1,-13,7.0,0,0,0.0,7.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4066372,Kevin Huerter,DET,24,12,5,6,2,3,0,0,0,2,2,2,0,0,0,2,8,19.0,0,0,0.0,19.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4278562,Paul Reed,DET,22,2,1,5,0,1,0,0,5,2,1,2,3,0,5,4,12,20.75,0,0,0.0,20.75
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4683771,Ronald Holland II,DET,24,11,4,9,1,2,2,2,6,0,3,1,1,1,5,3,-1,21.5,0,0,0.0,21.5
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4397882,Tolu Smith,DET,10,1,0,0,0,0,1,2,1,2,0,0,0,0,1,5,-3,5.25,0,0,0.0,5.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4683634,Bennedict Mathurin,NO,25,20,4,9,2,5,10,13,3,1,0,1,0,0,3,1,12,28.25,0,0,0.0,28.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4576086,Bryce McGowens,NO,27,2,1,5,0,1,0,1,3,1,2,3,0,2,1,1,-15,12.25,0,0,0.0,12.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,3442,DeAndre Jordan,NO,19,7,3,3,0,0,1,2,5,3,1,0,1,0,5,2,-11,19.25,0,0,0.0,19.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4869780,Derik Queen,NO,21,15,5,7,0,0,5,7,10,6,4,3,0,2,8,2,-4,40.5,1,0,1.5,42.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4277813,Herbert Jones,NO,17,1,0,6,0,1,1,2,1,2,1,1,0,1,0,4,-6,6.75,0,0,0.0,6.75
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4437244,Jalen Green,NO,28,19,7,14,2,5,3,3,2,1,0,0,0,0,2,3,-23,24.0,0,0,0.0,24.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,5144091,Jeremiah Fears,NO,30,8,4,10,0,2,0,1,3,3,3,1,1,1,2,2,-22,18.75,0,0,0.0,18.75
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4997538,Karlo Matkovic,NO,7,2,1,2,0,1,0,0,1,1,1,0,1,1,0,0,2,6.25,0,0,0.0,6.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,3907823,Terance Mann,NO,7,2,1,2,0,0,0,0,0,0,0,0,0,0,0,2,2,2.0,0,0,0.0,2.0
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4431675,Trendon Watford,NO,20,2,1,1,0,0,0,0,5,1,2,1,0,1,4,3,0,10.75,0,0,0.0,10.75
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,5061589,Yves Missi,NO,7,2,1,3,0,0,0,0,3,1,0,0,0,1,2,0,2,7.25,0,0,0.0,7.25
+401910220,2026-12-30,New Orleans Pelicans at Detroit Pistons,4395628,Zion Williamson,NO,32,17,5,15,0,0,7,13,5,0,5,2,0,1,4,2,-27,24.75,0,0,0.0,24.75
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4702656,Alijah Martin,TOR,10,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,-5,1.25,0,0,0.0,1.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5149115,Allen Graves,TOR,25,5,1,2,1,2,2,2,2,1,0,0,2,2,0,2,19,13.5,0,0,0.0,13.5
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5093267,Collin Murray-Boyles,TOR,31,16,5,10,1,1,5,6,7,5,3,0,1,2,5,4,8,33.25,0,0,0.0,33.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4684272,Ja'Kobe Walter,TOR,37,9,3,10,1,7,2,3,4,1,2,3,0,2,2,3,3,21.0,0,0,0.0,21.0
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4432737,Jaden Bradley,TOR,14,4,2,3,0,0,0,0,3,2,0,1,0,0,3,0,14,12.75,0,0,0.0,12.75
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,3134908,Jakob Poeltl,TOR,31,19,9,14,0,0,1,3,9,2,0,1,0,2,7,3,-12,35.25,0,0,0.0,35.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4432241,Jamal Shead,TOR,34,17,7,14,1,4,2,2,5,10,3,0,0,2,3,3,-1,37.25,1,0,1.5,38.75
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4431893,Jamison Battle,TOR,14,8,3,6,2,4,0,0,5,1,0,1,0,0,5,1,10,18.75,0,0,0.0,18.75
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4432586,Nate Bittle,TOR,8,0,0,3,0,2,0,0,3,0,0,0,0,1,2,0,11,3.75,0,0,0.0,3.75
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4395625,RJ Barrett,TOR,36,35,12,20,2,7,9,13,5,6,3,0,0,0,5,3,18,49.75,0,0,0.0,49.75
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4279143,Tyreke Key,TOR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0.0,0.0
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5142718,AJ Dybantsa,WSH,32,19,5,14,0,2,9,12,7,2,3,0,0,0,7,3,-12,29.25,0,0,0.0,29.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5160992,Alex Sarr,WSH,32,24,10,13,2,3,2,2,4,1,1,0,2,0,4,3,2,35.0,0,0,0.0,35.0
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,2581184,Anthony Gill,WSH,1,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,3.5,0,0,0.0,3.5
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5104155,Bilal Coulibaly,WSH,30,9,4,6,1,3,0,1,2,1,0,0,1,1,1,5,1,15.5,0,0,0.0,15.5
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4845374,Bub Carrington,WSH,24,4,1,1,0,0,2,2,1,3,3,2,1,0,1,4,0,14.25,0,0,0.0,14.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4278129,Deandre Ayton,WSH,12,0,0,0,0,0,0,0,4,0,0,0,0,1,3,0,-10,5.0,0,0,0.0,5.0
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5106708,John Ukomadu,WSH,26,6,2,7,1,4,1,2,2,2,0,2,1,1,1,2,-13,18.0,0,0,0.0,18.0
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4277905,Trae Young,WSH,32,17,4,11,2,8,7,8,1,9,3,1,0,0,1,2,-18,33.25,0,0,0.0,33.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,5238230,Tre Johnson,WSH,28,12,4,12,2,7,2,2,3,5,2,2,0,1,2,2,-1,27.25,0,0,0.0,27.25
+401910221,2026-12-30,Washington Wizards at Toronto Raptors,4432819,Tre Mann,WSH,22,6,2,7,1,3,1,2,5,2,1,1,0,1,4,2,-15,17.25,0,0,0.0,17.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4593841,Baylor Scheierman,BOS,26,5,2,5,1,3,0,0,8,0,0,0,0,4,4,1,17,15.5,0,0,0.0,15.5
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,5142621,Chris Cenac Jr.,BOS,4,0,0,2,0,0,0,0,1,0,0,1,0,1,0,1,-3,3.25,0,0,0.0,3.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,3078576,Derrick White,BOS,28,5,2,12,1,8,0,0,3,3,1,1,1,1,2,3,-7,17.25,0,0,0.0,17.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,5175647,Hugo Gonzalez,BOS,9,5,2,2,1,1,0,0,2,0,0,1,0,0,2,2,10,10.0,0,0,0.0,10.0
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4065648,Jayson Tatum,BOS,35,24,6,14,2,8,10,13,6,10,4,1,1,0,6,3,1,49.5,1,0,1.5,51.0
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4683689,Jordan Walsh,BOS,7,2,1,2,0,1,0,0,4,0,0,1,0,3,1,1,-8,9.0,0,0,0.0,9.0
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4277951,Luka Garza,BOS,5,3,1,2,1,2,0,2,0,0,0,0,0,0,0,0,7,3.5,0,0,0.0,3.5
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4351852,Mitchell Robinson,BOS,19,2,1,1,0,0,0,0,6,1,2,3,0,2,4,2,18,16.0,0,0,0.0,16.0
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4397424,Neemias Queta,BOS,20,11,3,9,1,1,4,4,5,0,0,1,2,2,3,4,-10,23.75,0,0,0.0,23.75
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4251,Paul George,BOS,33,25,9,15,4,7,3,3,5,3,3,2,0,1,4,2,19,40.25,0,0,0.0,40.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4066354,Payton Pritchard,BOS,35,27,10,19,5,12,2,2,5,2,2,1,0,3,2,1,19,39.75,0,0,0.0,39.75
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4397251,Ron Harper Jr.,BOS,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1.25,0,0,0.0,1.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4065804,Sam Hauser,BOS,18,6,2,7,2,6,0,0,3,0,1,1,0,0,3,1,12,12.25,0,0,0.0,12.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,2990984,Buddy Hield,CHI,22,10,3,11,2,9,2,2,6,0,0,2,0,2,4,1,-6,22.5,0,0,0.0,22.5
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,5095151,Caleb Wilson,CHI,22,3,1,11,0,7,1,2,5,1,3,0,0,2,3,1,-17,9.25,0,0,0.0,9.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4432822,Isaac Okoro,CHI,17,8,3,5,2,3,0,0,4,1,0,0,0,2,2,2,-1,15.5,0,0,0.0,15.5
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4871145,Josh Giddey,CHI,20,8,2,10,1,5,3,3,5,6,2,0,1,1,4,0,-5,24.75,0,0,0.0,24.75
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4711294,Matas Buzelis,CHI,29,16,5,12,3,9,3,3,7,1,2,0,0,1,6,3,2,26.75,0,0,0.0,26.75
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4278067,Nic Claxton,CHI,28,7,2,4,0,0,3,3,12,3,0,0,0,8,4,2,7,26.5,0,0,0.0,26.5
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,5242496,Noa Essengue,CHI,18,11,4,8,2,6,1,2,1,0,1,1,1,0,1,3,-24,16.75,0,0,0.0,16.75
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,2595516,Norman Powell,CHI,29,17,5,12,3,5,4,4,0,0,3,3,0,0,0,2,-6,23.0,0,0,0.0,23.0
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4431687,Patrick Williams,CHI,19,5,2,3,1,2,0,0,2,1,0,0,1,0,2,3,-1,11.5,0,0,0.0,11.5
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4395626,Tre Jones,CHI,28,13,3,8,0,1,7,8,3,6,3,1,0,2,1,0,-10,26.25,0,0,0.0,26.25
+401910222,2026-12-30,Boston Celtics at Chicago Bulls,4066650,Zach Collins,CHI,8,2,1,4,0,2,0,0,1,1,1,0,0,1,0,3,-14,4.25,0,0,0.0,4.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,5105637,Adem Bona,PHI,19,2,1,4,0,0,0,0,6,0,0,1,1,1,5,2,10,13.5,0,0,0.0,13.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4351851,Anfernee Simons,PHI,24,15,6,11,3,6,0,0,3,0,1,1,0,0,3,2,-17,21.75,0,0,0.0,21.75
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,3912848,Dean Wade,PHI,26,3,1,2,1,2,0,0,6,2,0,1,0,3,3,3,4,16.0,0,0,0.0,16.0
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4870562,Dominick Barlow,PHI,29,5,2,4,0,0,1,1,3,4,2,0,1,2,1,2,-14,15.75,0,0,0.0,15.75
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4432446,Jabari Walker,PHI,12,3,1,2,1,2,0,0,3,0,0,0,0,0,3,0,-7,7.25,0,0,0.0,7.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,3917376,Jaylen Brown,PHI,37,36,14,21,3,7,5,8,6,3,3,3,1,1,5,4,-1,56.0,0,0,0.0,56.0
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,2581018,Kentavious Caldwell-Pope,PHI,24,11,4,9,3,7,0,0,1,1,0,1,0,0,1,0,-12,17.25,0,0,0.0,17.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4873090,Labaron Philon Jr.,PHI,2,0,0,3,0,3,0,0,0,0,1,1,0,0,0,1,-6,1.5,0,0,0.0,1.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4431678,Tyrese Maxey,PHI,38,34,12,23,1,8,9,11,5,8,3,2,1,0,5,0,11,57.25,0,0,0.0,57.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,5124612,VJ Edgecombe,PHI,28,8,2,4,0,1,4,4,4,2,2,1,1,0,4,4,2,19.0,0,0,0.0,19.0
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4278585,Collin Gillespie,PHX,27,19,6,14,3,8,4,4,2,4,2,1,0,1,1,1,21,30.0,0,0,0.0,30.0
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,3907497,Dejounte Murray,PHX,21,9,2,9,1,3,4,4,1,3,0,0,0,0,1,2,-15,15.25,0,0,0.0,15.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,3136193,Devin Booker,PHX,38,36,11,20,5,9,9,11,1,6,7,1,0,1,0,2,-17,47.25,0,0,0.0,47.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4431695,Drew Timme,PHX,9,5,2,3,1,1,0,0,2,1,0,0,0,0,2,3,6,9.5,0,0,0.0,9.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4278402,Jordan Goodwin,PHX,27,3,1,7,1,5,0,0,7,1,1,2,0,0,7,3,4,17.25,0,0,0.0,17.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,5203685,Khaman Maluach,PHX,19,2,1,2,0,0,0,0,8,0,1,0,1,1,7,2,8,13.5,0,0,0.0,13.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,3913174,Luke Kennard,PHX,21,9,3,6,3,4,0,0,1,1,2,0,0,0,1,0,14,12.25,0,0,0.0,12.25
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4066383,Miles Bridges,PHX,40,33,11,14,6,8,5,6,6,6,2,1,0,3,3,3,17,53.5,0,0,0.0,53.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4601023,Oso Ighodaro,PHX,13,4,2,4,0,0,0,0,6,0,0,1,0,4,2,1,-13,13.5,0,0,0.0,13.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,5105977,Rasheer Fleming,PHX,6,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,11,2.5,0,0,0.0,2.5
+401910223,2026-12-30,Philadelphia 76ers at Phoenix Suns,4888725,Ryan Dunn,PHX,20,3,1,3,1,2,0,0,5,2,0,1,0,1,4,1,-6,14.75,0,0,0.0,14.75
+401910224,2026-12-30,New York Knicks at Utah Jazz,3934672,Jalen Brunson,NY,39,23,8,24,1,7,6,10,4,6,3,0,0,0,4,3,-6,36.0,0,0,0.0,36.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,4432808,James Wiseman,NY,8,6,3,3,0,0,0,0,2,0,1,1,1,1,1,2,7,12.0,0,0,0.0,12.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,2528426,Jordan Clarkson,NY,10,5,2,3,1,2,0,0,2,0,2,0,0,0,2,5,6,7.0,0,0,0.0,7.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,4277869,Jose Alvarado,NY,13,2,0,4,0,3,2,2,2,5,0,0,0,1,1,1,6,12.0,0,0,0.0,12.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,3062679,Josh Hart,NY,35,15,5,10,3,6,2,2,7,6,0,1,1,2,5,3,-4,38.25,0,0,0.0,38.25
+401910224,2026-12-30,New York Knicks at Utah Jazz,3136195,Karl-Anthony Towns,NY,37,20,6,8,1,1,7,7,13,8,2,1,1,3,10,3,6,51.75,1,0,1.5,53.25
+401910224,2026-12-30,New York Knicks at Utah Jazz,3914044,Landry Shamet,NY,24,5,1,4,0,2,3,3,2,0,0,2,0,1,1,4,5,11.5,0,0,0.0,11.5
+401910224,2026-12-30,New York Knicks at Utah Jazz,3147657,Mikal Bridges,NY,33,14,5,10,2,6,2,3,1,0,2,1,0,0,1,1,-5,17.25,0,0,0.0,17.25
+401910224,2026-12-30,New York Knicks at Utah Jazz,3934719,OG Anunoby,NY,40,25,10,17,3,8,2,2,8,2,3,1,2,1,7,3,1,44.0,0,0,0.0,44.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,5211983,Pacome Dadiet,NY,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,4,0.0,0,0,0.0,0.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,4873138,Ace Bailey,UTAH,32,12,5,10,0,3,2,2,4,5,1,0,0,2,2,3,10,24.0,0,0,0.0,24.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,5105839,Brice Sensabaugh,UTAH,22,14,4,14,3,11,3,3,4,1,1,0,0,0,4,2,5,21.5,0,0,0.0,21.5
+401910224,2026-12-30,New York Knicks at Utah Jazz,4432174,Cam Thomas,UTAH,12,5,2,5,0,2,1,2,0,0,0,0,0,0,0,3,-16,5.0,0,0,0.0,5.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,4683766,Isaiah Collier,UTAH,12,0,0,0,0,0,0,2,1,3,3,0,0,0,1,3,-7,4.25,0,0,0.0,4.25
+401910224,2026-12-30,New York Knicks at Utah Jazz,4277961,Jaren Jackson Jr.,UTAH,20,8,4,11,0,3,0,2,4,2,1,1,0,1,3,3,-7,17.5,0,0,0.0,17.5
+401910224,2026-12-30,New York Knicks at Utah Jazz,4065663,Josh Okogie,UTAH,16,0,0,1,0,1,0,0,0,0,1,2,0,0,0,3,-14,3.5,0,0,0.0,3.5
+401910224,2026-12-30,New York Knicks at Utah Jazz,4433627,Keyonte George,UTAH,37,19,3,12,2,8,11,11,4,11,5,1,0,1,3,3,3,41.0,1,0,1.5,42.5
+401910224,2026-12-30,New York Knicks at Utah Jazz,4066336,Lauri Markkanen,UTAH,35,24,7,16,5,11,5,5,8,1,3,2,0,3,5,1,12,40.5,0,0,0.0,40.5
+401910224,2026-12-30,New York Knicks at Utah Jazz,4277919,Mo Bamba,UTAH,28,6,3,5,0,1,0,0,12,1,1,0,2,4,8,3,2,26.0,0,0,0.0,26.0
+401910224,2026-12-30,New York Knicks at Utah Jazz,3133602,Svi Mykhailiuk,UTAH,27,23,7,10,7,9,2,2,6,3,1,1,0,1,5,3,-8,40.0,0,0,0.0,40.0
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,3213,Al Horford,GS,19,2,1,7,0,6,0,0,6,3,2,2,0,1,5,0,3,17.0,0,0,0.0,17.0
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4709138,Brandin Podziemski,GS,34,26,10,21,6,11,0,0,4,2,0,1,0,2,2,1,5,39.0,0,0,0.0,39.0
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4397040,Brandon Williams,GS,23,18,5,16,1,5,7,8,2,3,0,0,0,1,1,1,2,25.5,0,0,0.0,25.5
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4397886,Charles Bassey,GS,29,8,4,10,0,0,0,0,11,2,0,0,1,4,7,0,-2,26.75,0,0,0.0,26.75
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,2990969,Georges Niang,GS,22,10,4,7,2,3,0,0,5,1,3,0,0,1,4,5,0,17.25,0,0,0.0,17.25
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4997536,Gui Santos,GS,27,16,5,9,2,4,4,4,5,3,2,0,0,1,4,5,-13,26.75,0,0,0.0,26.75
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4433149,LJ Cryer,GS,13,3,0,3,0,3,3,3,2,4,0,1,0,1,1,0,0,13.5,0,0,0.0,13.5
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4897449,Malevy Leons,GS,26,4,2,7,0,1,0,0,8,2,2,0,0,4,4,1,1,16.0,0,0,0.0,16.0
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4897262,Will Richard,GS,12,0,0,0,0,0,0,0,1,0,1,2,0,0,1,2,0,4.75,0,0,0.0,4.75
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,5175737,Yaxel Lendeborg,GS,36,19,6,11,1,5,6,9,7,2,5,2,2,0,7,5,9,36.75,0,0,0.0,36.75
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4871144,Alperen Sengun,HOU,34,17,8,20,0,2,1,2,10,9,4,0,0,3,7,4,0,41.0,1,0,1.5,42.5
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4684740,Amen Thompson,HOU,38,15,5,9,0,2,5,8,7,5,0,1,0,3,4,0,-5,33.25,0,0,0.0,33.25
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,3037789,Bogdan Bogdanovic,HOU,21,11,3,11,1,6,4,5,2,2,0,1,0,0,2,1,4,19.0,0,0,0.0,19.0
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,3102529,Clint Capela,HOU,12,4,2,7,0,0,0,0,11,0,1,0,0,6,5,0,1,17.25,0,0,0.0,17.25
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4592857,Isaiah Crawford,HOU,21,3,1,5,1,4,0,0,3,1,0,1,1,2,1,2,-2,12.75,0,0,0.0,12.75
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4432639,Jabari Smith Jr.,HOU,38,28,11,17,4,6,2,2,2,3,0,0,3,0,2,3,-5,43.0,0,0,0.0,43.0
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,3136777,Jae'Sean Tate,HOU,13,2,0,2,0,1,2,6,6,1,1,1,0,2,4,3,3,12.5,0,0,0.0,12.5
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,2990992,Marcus Smart,HOU,33,10,3,12,2,11,2,2,3,2,1,3,1,0,3,3,0,25.25,0,0,0.0,25.25
+401910225,2026-12-30,Houston Rockets at Golden State Warriors,4711272,Reed Sheppard,HOU,31,15,5,10,3,6,2,2,2,5,3,4,2,0,2,3,-1,37.0,0,0,0.0,37.0
