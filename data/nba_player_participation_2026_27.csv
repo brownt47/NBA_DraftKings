@@ -12975,3 +12975,233 @@ GAME_ID,GAME_DATE,PLAYER_ID,PLAYER_NAME,TEAM,PLAYED,DID_NOT_PLAY,DNP_REASON,ACTI
 401910225,2026-12-30,4711272,Reed Sheppard,HOU,True,False,,True,True,31
 401910225,2026-12-30,2991235,Steven Adams,HOU,False,True,COACH'S DECISION,False,False,
 401910225,2026-12-30,4433192,Tari Eason,HOU,False,True,LEFT THIGH,False,False,
+401910226,2026-12-31,4433287,Brandon Miller,CHA,True,False,,False,True,37
+401910226,2026-12-31,5060701,Christian Anderson,CHA,True,False,,True,False,26
+401910226,2026-12-31,3032979,Dennis Schroder,CHA,True,False,,False,True,27
+401910226,2026-12-31,3135045,Grayson Allen,CHA,True,False,,False,True,29
+401910226,2026-12-31,5281370,Hannes Steinbach,CHA,True,False,,True,False,2
+401910226,2026-12-31,5239590,Liam McNeeley,CHA,True,False,,True,False,2
+401910226,2026-12-31,4433249,Moussa Diabate,CHA,True,False,,False,True,23
+401910226,2026-12-31,4396971,Naz Reid,CHA,True,False,,False,True,40
+401910226,2026-12-31,2583632,Royce O'Neale,CHA,True,False,,False,False,6
+401910226,2026-12-31,4576060,Ryan Kalkbrenner,CHA,True,False,,False,False,12
+401910226,2026-12-31,4602025,Sion James,CHA,True,False,,True,False,19
+401910226,2026-12-31,5211176,Tidjane Salaun,CHA,True,False,,True,False,17
+401910226,2026-12-31,5061568,Carter Bryant,SA,True,False,,True,False,27
+401910226,2026-12-31,4395630,Devin Vassell,SA,True,False,,False,True,32
+401910226,2026-12-31,5037871,Dylan Harper,SA,True,False,,False,True,31
+401910226,2026-12-31,6578,Harrison Barnes,SA,False,True,COACH'S DECISION,False,False,
+401910226,2026-12-31,5107968,Ja'Kobi Gillespie,SA,True,False,,True,False,13
+401910226,2026-12-31,3134916,Jordan McLaughlin,SA,False,True,COACH'S DECISION,False,False,
+401910226,2026-12-31,4592479,Julian Champagnie,SA,True,False,,True,True,36
+401910226,2026-12-31,3064560,Luke Kornet,SA,True,False,,False,False,15
+401910226,2026-12-31,4845367,Stephon Castle,SA,True,False,,True,True,35
+401910226,2026-12-31,5105809,Tarris Reed Jr.,SA,True,False,,True,False,2
+401910226,2026-12-31,6440,Tobias Harris,SA,True,False,,False,False,21
+401910226,2026-12-31,5104157,Victor Wembanyama,SA,True,False,,False,True,28
+401910227,2026-12-31,2490149,CJ McCollum,ATL,True,False,,False,False,18
+401910227,2026-12-31,4280151,Corey Kispert,ATL,True,False,,False,False,22
+401910227,2026-12-31,2578185,Dorian Finney-Smith,ATL,False,True,COACH'S DECISION,False,False,
+401910227,2026-12-31,4869342,Dyson Daniels,ATL,True,False,,True,True,36
+401910227,2026-12-31,4431714,Jalen Wilson,ATL,True,False,,False,False,15
+401910227,2026-12-31,5149077,Kingston Flemings,ATL,True,False,,True,True,31
+401910227,2026-12-31,4397020,Luguentz Dort,ATL,True,False,,True,True,29
+401910227,2026-12-31,4278039,Nickeil Alexander-Walker,ATL,True,False,,True,True,35
+401910227,2026-12-31,4431680,Onyeka Okongwu,ATL,True,False,,True,True,32
+401910227,2026-12-31,4684443,Rafael Castro,ATL,False,True,COACH'S DECISION,False,False,
+401910227,2026-12-31,4431941,RayJ Dennis,ATL,False,True,COACH'S DECISION,False,False,
+401910227,2026-12-31,5106262,Zuby Ejiofor,ATL,True,False,,False,False,22
+401910227,2026-12-31,4397475,AJ Green,MIL,True,False,,False,True,29
+401910227,2026-12-31,5214989,Bogoljub Markovic,MIL,True,False,,True,False,7
+401910227,2026-12-31,5082206,Brayden Burries,MIL,True,False,,False,True,37
+401910227,2026-12-31,2991043,Caris LeVert,MIL,False,True,COACH'S DECISION,False,False,
+401910227,2026-12-31,4397114,Cormac Ryan,MIL,True,False,,True,False,1
+401910227,2026-12-31,4277922,Jericho Sims,MIL,True,False,,True,False,7
+401910227,2026-12-31,5214640,Kasparas Jakucionis,MIL,True,False,,True,False,20
+401910227,2026-12-31,5105623,Kel'el Ware,MIL,True,False,,False,True,36
+401910227,2026-12-31,5164559,Nate Ament,MIL,True,False,,False,False,26
+401910227,2026-12-31,4997526,Ousmane Dieng,MIL,True,False,,False,False,24
+401910227,2026-12-31,4397233,Pete Nance,MIL,True,False,,True,True,20
+401910227,2026-12-31,4395725,Tyler Herro,MIL,True,False,,False,True,34
+401910228,2026-12-31,4701233,Craig Porter Jr.,CLE,True,False,,False,False,22
+401910228,2026-12-31,3908809,Donovan Mitchell,CLE,True,False,,False,True,35
+401910228,2026-12-31,4432158,Evan Mobley,CLE,True,False,,False,True,32
+401910228,2026-12-31,3992,James Harden,CLE,True,False,,False,True,36
+401910228,2026-12-31,4066328,Jarrett Allen,CLE,True,False,,False,True,30
+401910228,2026-12-31,4997530,Khalifa Diop,CLE,False,True,COACH'S DECISION,False,False,
+401910228,2026-12-31,2995706,Mario Hezonja,CLE,True,False,,True,False,1
+401910228,2026-12-31,5041951,Meleek Thomas,CLE,True,False,,True,False,19
+401910228,2026-12-31,4576087,Peyton Watson,CLE,True,False,,True,False,28
+401910228,2026-12-31,4066757,Sam Merrill,CLE,True,False,,False,True,31
+401910228,2026-12-31,3934723,Thomas Bryant,CLE,True,False,,True,False,6
+401910228,2026-12-31,5023693,Tyrese Proctor,CLE,True,False,,True,False,1
+401910228,2026-12-31,3064290,Aaron Gordon,LAC,True,False,,False,True,21
+401910228,2026-12-31,3913176,Brandon Ingram,LAC,True,False,,False,True,24
+401910228,2026-12-31,3448,Brook Lopez,LAC,True,False,,False,True,18
+401910228,2026-12-31,4845363,Cam Christie,LAC,True,False,,True,False,10
+401910228,2026-12-31,4396907,Darius Garland,LAC,True,False,,False,True,28
+401910228,2026-12-31,5106258,Gradey Dick,LAC,True,False,,True,False,24
+401910228,2026-12-31,4432170,Isaiah Jackson,LAC,True,False,,False,False,10
+401910228,2026-12-31,4398390,Jalen Pickett,LAC,True,False,,True,False,12
+401910228,2026-12-31,5254165,Keaton Wagler,LAC,True,False,,False,False,21
+401910228,2026-12-31,4702352,Kobe Sanders,LAC,True,False,,True,True,28
+401910228,2026-12-31,4065778,Max Strus,LAC,True,False,,False,False,23
+401910228,2026-12-31,5108024,Yanic Konan Niederhauser,LAC,True,False,,True,False,20
+401910228,2026-12-31,4431690,Zeke Nnaji,LAC,False,True,COACH'S DECISION,False,False,
+401910229,2026-12-31,4396909,Aaron Nesmith,IND,True,False,,False,True,25
+401910229,2026-12-31,4395712,Andrew Nembhard,IND,True,False,,False,True,24
+401910229,2026-12-31,4683935,Blake Wesley,IND,True,False,,True,False,19
+401910229,2026-12-31,5105854,Braden Smith,IND,True,False,,True,False,6
+401910229,2026-12-31,4017837,Ivica Zubac,IND,True,False,,False,True,27
+401910229,2026-12-31,4398207,Jalen Slawson,IND,True,False,,True,False,11
+401910229,2026-12-31,5106060,Jarace Walker,IND,True,False,,True,False,5
+401910229,2026-12-31,4065731,Jay Huff,IND,True,False,,True,False,10
+401910229,2026-12-31,5157066,Johnny Furphy,IND,True,False,,False,False,15
+401910229,2026-12-31,3133603,Kelly Oubre Jr.,IND,True,False,,False,True,26
+401910229,2026-12-31,2580365,Larry Nance Jr.,IND,True,False,,False,False,10
+401910229,2026-12-31,4278355,Obi Toppin,IND,True,False,,False,False,18
+401910229,2026-12-31,3149673,Pascal Siakam,IND,True,False,,False,True,25
+401910229,2026-12-31,2530530,T.J. McConnell,IND,True,False,,False,False,17
+401910229,2026-12-31,4593034,Alex Morales,ORL,True,False,,True,False,6
+401910229,2026-12-31,4712849,Anthony Black,ORL,True,False,,False,False,26
+401910229,2026-12-31,4397204,Colin Castleton,ORL,True,False,,True,False,7
+401910229,2026-12-31,4066320,Desmond Bane,ORL,True,False,,False,True,25
+401910229,2026-12-31,4432165,Jalen Suggs,ORL,True,False,,False,True,26
+401910229,2026-12-31,4278572,Jamal Cain,ORL,True,False,,True,False,25
+401910229,2026-12-31,5239561,Jase Richardson,ORL,True,False,,True,False,8
+401910229,2026-12-31,3133635,Jevon Carter,ORL,True,False,,True,False,15
+401910229,2026-12-31,4397140,Kevin Porter Jr.,ORL,True,False,,False,False,23
+401910229,2026-12-31,6478,Nikola Vucevic,ORL,True,False,,False,True,28
+401910229,2026-12-31,4702382,Tristan da Silva,ORL,True,False,,False,True,27
+401910229,2026-12-31,4277847,Wendell Carter Jr.,ORL,True,False,,False,True,25
+401910230,2026-12-31,4065813,Alpha Diallo,DEN,False,True,COACH'S DECISION,False,False,
+401910230,2026-12-31,4565698,Bryce Hopkins,DEN,True,False,,False,False,16
+401910230,2026-12-31,5105592,Cam Whitmore,DEN,False,True,COACH'S DECISION,False,False,
+401910230,2026-12-31,3138196,Cameron Johnson,DEN,True,False,,True,True,35
+401910230,2026-12-31,4431767,Christian Braun,DEN,True,False,,True,True,37
+401910230,2026-12-31,4433607,DaRon Holmes II,DEN,False,True,COACH'S DECISION,False,False,
+401910230,2026-12-31,3936299,Jamal Murray,DEN,True,False,,True,True,37
+401910230,2026-12-31,4432181,Julian Strawther,DEN,True,False,,False,False,22
+401910230,2026-12-31,2991139,Kris Dunn,DEN,True,False,,True,True,35
+401910230,2026-12-31,4277848,Marvin Bagley III,DEN,True,False,,False,False,19
+401910230,2026-12-31,3112335,Nikola Jokic,DEN,True,False,,True,True,30
+401910230,2026-12-31,4433629,Ryan Nembhard,DEN,True,False,,False,False,8
+401910230,2026-12-31,3135046,Tyus Jones,DEN,False,True,COACH'S DECISION,False,False,
+401910230,2026-12-31,4397002,Ayo Dosunmu,MIN,True,False,,True,True,31
+401910230,2026-12-31,4592492,Bones Hyland,MIN,False,True,RIGHT ANKLE SPRAIN,False,False,
+401910230,2026-12-31,4895758,Cody Williams,MIN,True,False,,True,True,30
+401910230,2026-12-31,3934673,Donte DiVincenzo,MIN,True,False,,True,False,24
+401910230,2026-12-31,5061585,Isaiah Evans,MIN,True,False,,False,False,3
+401910230,2026-12-31,4431671,Jaden McDaniels,MIN,True,False,,True,True,37
+401910230,2026-12-31,4433569,Johni Broome,MIN,True,False,,False,False,8
+401910230,2026-12-31,4432816,LaMelo Ball,MIN,True,False,,False,True,32
+401910230,2026-12-31,3032976,Rudy Gobert,MIN,True,False,,True,True,40
+401910230,2026-12-31,4432847,Terrence Shannon Jr.,MIN,False,True,LEFT WRIST INJURY,False,False,
+401910230,2026-12-31,3136196,Trey Lyles,MIN,True,False,,False,False,15
+401910230,2026-12-31,4592979,Zyon Pullin,MIN,True,False,,False,False,20
+401910231,2026-12-31,5107173,Danny Wolf,BKN,True,False,,False,True,26
+401910231,2026-12-31,4432194,Day'Ron Sharpe,BKN,True,False,,False,True,26
+401910231,2026-12-31,5175643,Egor Demin,BKN,True,False,,False,False,19
+401910231,2026-12-31,4702670,Grant Nelson,BKN,True,False,,True,False,15
+401910231,2026-12-31,4277956,Jordan Poole,BKN,True,False,,False,False,15
+401910231,2026-12-31,4687718,Josh Minott,BKN,True,False,,True,False,3
+401910231,2026-12-31,4870564,Joshua Jefferson,BKN,True,False,,True,False,21
+401910231,2026-12-31,3064514,Julius Randle,BKN,True,False,,False,True,28
+401910231,2026-12-31,4702177,Keon Ellis,BKN,True,False,,True,False,3
+401910231,2026-12-31,5101761,Mikel Brown Jr.,BKN,True,False,,False,True,29
+401910231,2026-12-31,3150844,Moritz Wagner,BKN,True,False,,False,False,7
+401910231,2026-12-31,4712896,Noah Clowney,BKN,True,False,,True,False,3
+401910231,2026-12-31,4397688,Trey Murphy III,BKN,True,False,,False,True,31
+401910231,2026-12-31,5105626,Tyler Bilodeau,BKN,True,False,,False,False,15
+401910231,2026-12-31,4917149,Alex Karaban,SAC,True,False,,True,False,20
+401910231,2026-12-31,4279318,Daeqwon Plowden,SAC,True,False,,False,False,15
+401910231,2026-12-31,5142620,Darius Acuff Jr.,SAC,True,False,,False,True,34
+401910231,2026-12-31,3155942,Domantas Sabonis,SAC,True,False,,False,True,15
+401910231,2026-12-31,4433174,Dylan Cardwell,SAC,True,False,,True,False,11
+401910231,2026-12-31,5106058,Emanuel Sharp,SAC,True,False,,True,False,8
+401910231,2026-12-31,5107897,Jonathan Mogbo,SAC,True,False,,True,False,4
+401910231,2026-12-31,4594327,Keegan Murray,SAC,True,False,,False,True,30
+401910231,2026-12-31,4066262,Malik Monk,SAC,True,False,,False,False,15
+401910231,2026-12-31,4898371,Maxime Raynaud,SAC,True,False,,False,False,25
+401910231,2026-12-31,4431679,Precious Achiuwa,SAC,True,False,,False,True,21
+401910231,2026-12-31,4709131,Sean Pedulla,SAC,True,False,,True,False,4
+401910231,2026-12-31,3064440,Zach LaVine,SAC,True,False,,False,True,36
+401910232,2026-12-31,5060631,Adou Thiero,LAL,True,False,,False,False,9
+401910232,2026-12-31,4066457,Austin Reaves,LAL,True,False,,True,True,37
+401910232,2026-12-31,4683774,Bronny James,LAL,False,True,COACH'S DECISION,False,False,
+401910232,2026-12-31,5113969,Cameron Carr,LAL,False,True,COACH'S DECISION,False,False,
+401910232,2026-12-31,5105817,Carson Cooper,LAL,True,False,,False,True,27
+401910232,2026-12-31,4277811,Collin Sexton,LAL,True,False,,False,False,9
+401910232,2026-12-31,4868423,Jaden Hardy,LAL,False,True,COACH'S DECISION,False,False,
+401910232,2026-12-31,4592691,Jake LaRavia,LAL,True,False,,False,True,28
+401910232,2026-12-31,4278077,Jarred Vanderbilt,LAL,True,False,,False,False,4
+401910232,2026-12-31,3155535,Kevon Looney,LAL,True,False,,False,False,11
+401910232,2026-12-31,3945274,Luka Doncic,LAL,True,False,,True,True,37
+401910232,2026-12-31,3907498,Matisse Thybulle,LAL,True,False,,True,True,22
+401910232,2026-12-31,4397014,Quentin Grimes,LAL,True,False,,True,False,31
+401910232,2026-12-31,4278580,Sandro Mamukelashvili,LAL,True,False,,False,False,15
+401910232,2026-12-31,4433137,Ziaire Williams,LAL,True,False,,True,False,12
+401910232,2026-12-31,4683634,Bennedict Mathurin,NO,True,False,,True,False,27
+401910232,2026-12-31,4576086,Bryce McGowens,NO,True,False,,False,True,28
+401910232,2026-12-31,3442,DeAndre Jordan,NO,False,True,COACH'S DECISION,False,False,
+401910232,2026-12-31,4869780,Derik Queen,NO,True,False,,True,True,34
+401910232,2026-12-31,4437244,Jalen Green,NO,True,False,,True,True,39
+401910232,2026-12-31,4703115,Jaron Pierre Jr.,NO,False,True,COACH'S DECISION,False,False,
+401910232,2026-12-31,5144091,Jeremiah Fears,NO,True,False,,True,True,39
+401910232,2026-12-31,4997538,Karlo Matkovic,NO,True,False,,False,False,4
+401910232,2026-12-31,4278104,Michael Porter Jr.,NO,False,True,ILLNESS,False,False,
+401910232,2026-12-31,4397136,Saddiq Bey,NO,True,False,,True,False,31
+401910232,2026-12-31,3907823,Terance Mann,NO,True,False,,False,False,12
+401910232,2026-12-31,4431675,Trendon Watford,NO,True,False,,False,True,17
+401910232,2026-12-31,5061589,Yves Missi,NO,True,False,,False,False,10
+401910233,2026-12-31,3059319,Andrew Wiggins,MIA,False,True,COACH'S DECISION,False,False,
+401910233,2026-12-31,4066261,Bam Adebayo,MIA,True,False,,True,True,37
+401910233,2026-12-31,3064482,Bobby Portis,MIA,False,True,COACH'S DECISION,False,False,
+401910233,2026-12-31,4278053,Davion Mitchell,MIA,True,False,,True,True,33
+401910233,2026-12-31,4066993,Dru Smith,MIA,False,True,COACH'S DECISION,False,False,
+401910233,2026-12-31,3032977,Giannis Antetokounmpo,MIA,True,False,,True,True,33
+401910233,2026-12-31,6475,Klay Thompson,MIA,True,False,,True,True,26
+401910233,2026-12-31,4431772,Myron Gardner,MIA,True,False,,False,True,26
+401910233,2026-12-31,4278076,Nick Richards,MIA,False,True,COACH'S DECISION,False,False,
+401910233,2026-12-31,4997528,Nikola Jovic,MIA,True,False,,True,False,21
+401910233,2026-12-31,4601025,Pelle Larsson,MIA,True,False,,False,False,26
+401910233,2026-12-31,5107157,Ryan Conwell,MIA,True,False,,False,False,20
+401910233,2026-12-31,3899664,Simone Fontecchio,MIA,True,False,,False,False,17
+401910233,2026-12-31,2528210,Tim Hardaway Jr.,MIA,False,True,ILLNESS,False,False,
+401910233,2026-12-31,5174983,Aday Mara,OKC,True,False,,False,True,26
+401910233,2026-12-31,2991350,Alex Caruso,OKC,True,False,,True,True,28
+401910233,2026-12-31,5241364,Bennett Stirtz,OKC,True,False,,False,False,25
+401910233,2026-12-31,4683692,Cason Wallace,OKC,False,True,LEFT SHOULDER SURGERY,False,False,
+401910233,2026-12-31,4222252,Isaiah Hartenstein,OKC,True,False,,True,True,26
+401910233,2026-12-31,4683778,Jared McCain,OKC,True,False,,True,True,35
+401910233,2026-12-31,4432823,Jaylin Williams,OKC,True,False,,False,False,16
+401910233,2026-12-31,3133626,Kenrich Williams,OKC,True,False,,True,False,27
+401910233,2026-12-31,4432185,Micah Peavy,OKC,True,False,,False,False,0
+401910233,2026-12-31,5159925,Nikola Topic,OKC,True,False,,False,False,19
+401910233,2026-12-31,4702384,Nique Clifford,OKC,False,True,COACH'S DECISION,False,False,
+401910233,2026-12-31,4278073,Shai Gilgeous-Alexander,OKC,True,False,,True,True,37
+401910234,2026-12-31,6585,Andre Drummond,NY,True,False,,False,False,5
+401910234,2026-12-31,4897943,Dalton Knecht,NY,True,False,,True,False,3
+401910234,2026-12-31,3934672,Jalen Brunson,NY,True,False,,False,True,37
+401910234,2026-12-31,4432808,James Wiseman,NY,True,False,,True,False,28
+401910234,2026-12-31,2528426,Jordan Clarkson,NY,True,False,,False,False,12
+401910234,2026-12-31,4277869,Jose Alvarado,NY,True,False,,True,False,17
+401910234,2026-12-31,3062679,Josh Hart,NY,True,False,,False,True,34
+401910234,2026-12-31,3136195,Karl-Anthony Towns,NY,True,False,,False,True,32
+401910234,2026-12-31,3147657,Mikal Bridges,NY,True,False,,False,True,37
+401910234,2026-12-31,5211983,Pacome Dadiet,NY,True,False,,True,True,31
+401910234,2026-12-31,4433225,Tyler Kolek,NY,True,False,,True,False,5
+401910234,2026-12-31,4278585,Collin Gillespie,PHX,True,False,,False,True,29
+401910234,2026-12-31,3907497,Dejounte Murray,PHX,False,True,ILLNESS,False,False,
+401910234,2026-12-31,3136193,Devin Booker,PHX,True,False,,False,True,37
+401910234,2026-12-31,4431695,Drew Timme,PHX,True,False,,True,False,8
+401910234,2026-12-31,4066268,Duop Reath,PHX,True,False,,True,False,2
+401910234,2026-12-31,4280245,Jamaree Bouyea,PHX,True,False,,True,False,20
+401910234,2026-12-31,4278402,Jordan Goodwin,PHX,True,False,,False,False,25
+401910234,2026-12-31,5203685,Khaman Maluach,PHX,True,False,,False,True,14
+401910234,2026-12-31,3913174,Luke Kennard,PHX,True,False,,False,False,18
+401910234,2026-12-31,4066383,Miles Bridges,PHX,True,False,,False,True,35
+401910234,2026-12-31,4601023,Oso Ighodaro,PHX,True,False,,False,False,26
+401910234,2026-12-31,4592714,Pat Spencer,PHX,True,False,,True,False,2
+401910234,2026-12-31,5105977,Rasheer Fleming,PHX,True,False,,True,False,8
+401910234,2026-12-31,4888725,Ryan Dunn,PHX,True,False,,False,True,17
